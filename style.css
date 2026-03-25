@@ -1,0 +1,32 @@
+body { font-family: 'Segoe UI', sans-serif; margin: 0; display: flex; background: #fff; }
+
+/* Sidebar */
+.sidebar { width: 260px; height: 100vh; background: #0f172a; position: fixed; color: #94a3b8; }
+.sidebar-header { padding: 20px; color: #f8fafc; font-weight: bold; border-bottom: 1px solid #1e293b; }
+.sidebar ul { list-style: none; padding: 0; }
+.sidebar ul li a { display: block; padding: 12px 20px; text-decoration: none; color: #cbd5e1; border-left: 4px solid transparent; }
+.sidebar ul li a:hover, .sidebar ul li a.active { background: #1e293b; color: #38bdf8; border-left: 4px solid #38bdf8; }
+
+/* Content */
+.content { margin-left: 260px; padding: 40px; max-width: 850px; line-height: 1.6; }
+h1 { font-size: 2.2rem; color: #1e293b; }
+h2 { border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; margin-top: 50px; color: #334155; }
+.tagline { color: #64748b; font-style: italic; }
+
+/* Infobox */
+.infobox { float: right; width: 260px; border: 1px solid #e2e8f0; border-radius: 8px; padding: 15px; margin-left: 20px; background: #f8fafc; }
+.infobox-title { text-align: center; font-weight: bold; margin-bottom: 10px; }
+.info-img { width: 100%; border-radius: 4px; }
+.infobox table { width: 100%; font-size: 0.85rem; }
+
+/* Code and Logic */
+.logic-box { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 15px; margin: 20px 0; }
+.code-container { background: #1e293b; color: #e2e8f0; padding: 20px; border-radius: 8px; overflow-x: auto; font-family: 'Courier New', monospace; }
+
+/* Hardware Grid */
+.grid-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin: 20px 0; }
+.grid-item { text-align: center; border: 1px solid #f1f5f9; padding: 10px; border-radius: 8px; }
+.grid-item img { width: 60px; height: 60px; object-fit: contain; }
+
+/* Video */
+.video-wrapper { border-radius: 12px; overflow: hidden; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
